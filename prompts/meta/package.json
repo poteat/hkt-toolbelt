@@ -22,7 +22,7 @@
     "ts-node": "^10.9.1"
   },
   "dependencies": {
-    "openai": "^3.2.1",
+    "openai": "^4.0.0",
     "ts-morph": "^18.0.0"
   }
 }
